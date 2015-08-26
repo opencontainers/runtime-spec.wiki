@@ -1,7 +1,7 @@
-Discussion w/ Video:
+# Discussion w/ Video:
 Video at https://plus.google.com/u/0/hangouts/onair/watch?hid=hoaevent/c8e0pd9od9qpcqo4q8snalacvbc&ytl=tyNRujGnT5c&wpsrc=yta 
 
-Topics:
+# Topics:
 •https://github.com/opencontainers/specs/pull/88
 •Devices/cgroups integration
 •ExtraFiles https://github.com/opencontainers/specs/pull/100
@@ -11,7 +11,7 @@ Topics:
 •https://github.com/opencontainers/specs/issues/95
 •
 
-Attendees:
+# Attendees:
 •Video
   ◦Mrunal Patel
   ◦Vincent Batts
@@ -24,7 +24,7 @@ Attendees:
 ◦Rob Dolin
 ◦David Liang
 
-Minutes:
+# Minutes:
 •https://github.com/opencontainers/specs/issues/108 
   ◦application and dependency metadata (to be able to apply version restrictions of version (openssl > x.x.x))
   ◦bundled application may not even be aware of lower level components
@@ -56,5 +56,5 @@ Minutes:
   ◦requirements on nailing down this kind of announcement, like the validation topic
   ◦brandon to file issue on releasing, version number, and tooling to validate
 
-Next Discussion:
+# Next Discussion:
 •
