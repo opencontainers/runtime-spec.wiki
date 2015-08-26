@@ -2,14 +2,13 @@
 Video at https://plus.google.com/u/0/hangouts/onair/watch?hid=hoaevent/c8e0pd9od9qpcqo4q8snalacvbc&ytl=tyNRujGnT5c&wpsrc=yta 
 
 # Topics:
-•https://github.com/opencontainers/specs/pull/88
-•Devices/cgroups integration
-•ExtraFiles https://github.com/opencontainers/specs/pull/100
-•application specific metadata (versions of libraries/commands)
-  ◦https://github.com/opencontainers/specs/issues/108 
-•testing - https://github.com/huawei-openlab/oct
-•https://github.com/opencontainers/specs/issues/95
-•
+* https://github.com/opencontainers/specs/pull/88
+* Devices/cgroups integration
+* ExtraFiles https://github.com/opencontainers/specs/pull/100
+* application specific metadata (versions of libraries/commands)
+  * https://github.com/opencontainers/specs/issues/108 
+* testing - https://github.com/huawei-openlab/oct
+* https://github.com/opencontainers/specs/issues/95
 
 # Attendees:
 •Video
