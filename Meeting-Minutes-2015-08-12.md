@@ -11,17 +11,17 @@ Video at https://plus.google.com/u/0/hangouts/onair/watch?hid=hoaevent/c8e0pd9od
 * https://github.com/opencontainers/specs/issues/95
 
 # Attendees:
-•Video
-  ◦Mrunal Patel
-  ◦Vincent Batts
-  ◦Rohit Jnagal
-  ◦Brandon Philips
-•IRC
-◦Phil Estes
-◦Lily Chen
-◦W. Trevor King
-◦Rob Dolin
-◦David Liang
+* Video
+  * Mrunal Patel
+  * Vincent Batts
+  * Rohit Jnagal
+  * Brandon Philips
+* IRC
+  * Phil Estes
+  * Lily Chen
+  * W. Trevor King
+  * Rob Dolin
+  * David Liang
 
 # Minutes:
 •https://github.com/opencontainers/specs/issues/108 
