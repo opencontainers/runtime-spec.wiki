@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [MeetingMinutes:](./MeetingMinutes:)
+> [Home](Home) ▸ [MeetingMinutes:](./MeetingMinutes:)
 
 # Discussion Notes
 
