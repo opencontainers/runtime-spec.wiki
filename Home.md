@@ -6,5 +6,5 @@ See [RoadMap](./RoadMap:)
 
 # Meeting Minutes
 
-See [Meeting Minutes](./Meeting-Minutes:)
+See [Meeting Minutes](./MeetingMinutes:)
 
