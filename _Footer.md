@@ -1,1 +1,1 @@
-Be sure to read the [CONTRIBUTING](https://github.com/opencontainers/specs#contributing) guidelines before reporting a new issue or open a pull request.
+Be sure to read the [CONTRIBUTING](https://github.com/opencontainers/specs#contributing) guidelines before reporting a new issue or opening a new pull request.
