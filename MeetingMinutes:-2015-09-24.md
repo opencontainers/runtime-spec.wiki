@@ -1,6 +1,8 @@
 # Discussion w/ Video:
 Video at https://bluejeans.com/1771332256/ 
 
+NOTE: This meeting was held on Thu, 9/24 instead of the usual Wed, 9/23 to avoid the holiday of Yom Kippur.
+
 # Topics:
 * Usability of spec
 * Validation and changes to go code/protocol buffers
