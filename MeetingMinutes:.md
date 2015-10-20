@@ -12,6 +12,6 @@ These are the minutes from our [weekly call](https://github.com/opencontainers/s
 * [2015-09-16](./MeetingMinutes:-2015-09-16) 
 * [2015-09-24](./MeetingMinutes:-2015-09-24) 
 * [2015-09-30](./MeetingMinutes:-2015-09-30)
-* 2015-10-07
+* [2015-10-07](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2015/opencontainers.2015-10-07-17.02.html)
 * [2015-10-14](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2015/opencontainers.2015-10-14-17.07.html) 
 * 2015-10-21
