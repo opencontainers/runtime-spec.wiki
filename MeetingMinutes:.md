@@ -1,6 +1,6 @@
 > [Home](Home) ▸ **MeetingMinutes:**
 
-These are the minutes from our [weekly call](https://github.com/opencontainers/specs#weekly-call)
+Below are the minutes from our [weekly call](https://github.com/opencontainers/specs#weekly-call)
 
 * [2015-07-22](./MeetingMinutes:-2015-07-22)
 * [2015-08-05](./MeetingMinutes:-2015-08-05)
@@ -14,4 +14,5 @@ These are the minutes from our [weekly call](https://github.com/opencontainers/s
 * [2015-09-30](./MeetingMinutes:-2015-09-30)
 * [2015-10-07](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2015/opencontainers.2015-10-07-17.02.html)
 * [2015-10-14](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2015/opencontainers.2015-10-14-17.07.html) 
-* 2015-10-21
+* 2015-10-21 (Canceled)
+* [2015-10-28](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2015/opencontainers.2015-10-28-17.02.html)
