@@ -17,3 +17,4 @@ Below are the minutes from our [weekly call](https://github.com/opencontainers/s
 * 2015-10-21 (Canceled)
 * [2015-10-28](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2015/opencontainers.2015-10-28-17.02.html)
 * [2015-11-04](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2015/opencontainers.2015-11-04-18.02.html)
+* [2015-11-11](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2015/opencontainers.2015-11-11-18.02.html) 
