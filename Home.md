@@ -18,4 +18,4 @@ See [Meeting Minutes](./MeetingMinutes:)
  * Networking 
   - [Docker networking article](https://docs.docker.com/v1.5/articles/networking/)
  * Image Encryption
-  - If you want to encrypt OCI bundle, GnuPG may be a good choice: [The GNU Privacy Guard](https://www.gnupg.org/)
+  - If you want to encrypt OCI bundle, [GnuPG](https://www.gnupg.org/) may be a good choice.
