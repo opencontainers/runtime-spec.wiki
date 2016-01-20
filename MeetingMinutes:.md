@@ -26,3 +26,4 @@ Below are the minutes from our [weekly call](https://github.com/opencontainers/s
 * 2015-12-23 (Canceled)
 * 2015-12-30 (Canceled)
 * [2016-01-06](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2016/opencontainers.2016-01-06-18.03.html)
+* [2016-01-20](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2016/opencontainers.2016-01-20-18.02.html)
