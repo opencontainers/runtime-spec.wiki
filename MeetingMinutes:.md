@@ -53,5 +53,7 @@ Below are the minutes from our [weekly call](https://github.com/opencontainers/s
 * [2016-07-13](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2016/opencontainers.2016-07-13-17.03.html)
 * [2016-07-20](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2016/opencontainers.2016-07-20-21.03.html)
 * [2016-07-27](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2016/opencontainers.2016-07-27-21.00.html)
-* ... TODO ...
+* [2016-08-10](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2016/opencontainers.2016-08-10-21.00.html)
+* [2016-08-17](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2016/opencontainers.2016-08-17-20.59.html)
+* [2016-08-31](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2016/opencontainers.2016-08-31-21.03.html)
 * [2016-09-07](http://ircbot.wl.linuxfoundation.org/meetings/opencontainers/2016/opencontainers.2016-09-07-21.00.html)
